@@ -66,7 +66,7 @@
     "nodule": {
       "laterality": "right",
       "lobe": "upper",
-      "segment": "segment 2",
+      "segment": "posterior segment (segment 2)",
       "peripheral": true,
       "dimensions_mm": [
         18.0
@@ -83,11 +83,11 @@
     "suv_max": 4.2,
     "malignancy_risks": [
       {
-        "model": "Brock",
+        "model": "Brock Model",
         "percent": 68.0
       },
       {
-        "model": "Mayo Clinic",
+        "model": "Mayo Clinic Model",
         "percent": 71.0
       }
     ],
@@ -119,11 +119,11 @@
       },
       {
         "field": "lung_rads",
-        "quote": "Lung-RADS Classification: Category 4B"
+        "quote": "Category 4B"
       },
       {
         "field": "suv_max",
-        "quote": "(SUVmax 4.2)"
+        "quote": "SUVmax 4.2"
       },
       {
         "field": "fev1_percent",

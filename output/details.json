@@ -13,7 +13,7 @@
     {
       "rule": "suspicious_nodule",
       "passed": true,
-      "explanation": "Suspicious nodule: Lung-RADS 4B, Brock malignancy risk 68%, Mayo Clinic malignancy risk 71%."
+      "explanation": "Suspicious nodule: Lung-RADS 4B, Brock malignancy risk 68%, Mayo Clinic Model malignancy risk 71%."
     },
     {
       "rule": "tissue_sampling_recommended",
@@ -80,14 +80,14 @@
     },
     {
       "code": "ambiguous_checkbox",
-      "message": "More than one request type is marked: Standard, Expedited.",
+      "message": "Cannot tell which request type was selected: Standard, Expedited all look marked.",
       "documents": [
         "01_Prior_Auth_Request_Form.pdf"
       ]
     },
     {
       "code": "ambiguous_checkbox",
-      "message": "More than one priority is marked: Urgent, Routine.",
+      "message": "Cannot tell which priority was selected: Urgent, Routine all look marked.",
       "documents": [
         "01_Prior_Auth_Request_Form.pdf"
       ]
@@ -124,7 +124,7 @@
     "provider_npi": "1234567890",
     "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
     "approach": "transbronchial",
-    "procedure_rationale": "This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed",
+    "procedure_rationale": "This approach is preferred over CT-guided transthoracic biopsy given: Peripheral location accessible via airways, Lower pneumothorax risk (important given underlying COPD), Ability to sample mediastinal nodes if needed.",
     "cpt_codes": [
       {
         "code": "31629",
@@ -161,7 +161,7 @@
     "facility": "UC Davis Medical Center, Sacramento, CA",
     "laterality": "right",
     "lobe": "upper",
-    "segment": "posterior segment",
+    "segment": "posterior",
     "peripheral": true,
     "nodule_dimensions_mm": [
       18.0,
@@ -181,7 +181,7 @@
         "percent": 68.0
       },
       {
-        "model": "Mayo Clinic",
+        "model": "Mayo Clinic Model",
         "percent": 71.0
       }
     ],
@@ -259,11 +259,11 @@
       },
       {
         "field": "lung_rads",
-        "quote": "Lung-RADS Classification: Category 4B"
+        "quote": "Category 4B"
       },
       {
         "field": "suv_max",
-        "quote": "(SUVmax 4.2)"
+        "quote": "SUVmax 4.2"
       },
       {
         "field": "fev1_percent",
@@ -295,7 +295,7 @@
     "03_CT_Chest_Report.pdf": [
       {
         "field": "nodule_size",
-        "quote": "18 x 15 mm part-solid nodule"
+        "quote": "There is an 18 x 15 mm part-solid nodule in the right upper lobe, posterior segment (series 3, image 47)."
       },
       {
         "field": "lung_rads",
@@ -305,7 +305,7 @@
     "04_Laboratory_Results.pdf": [
       {
         "field": "inr",
-        "quote": "INR 1.0 0.9-1.1"
+        "quote": "INR 1.0"
       }
     ],
     "05_Pulmonary_Function_Tests.pdf": [

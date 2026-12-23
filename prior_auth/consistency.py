@@ -352,7 +352,7 @@ def _check_form(documents: list[SourceDocument], add: Add) -> None:
             if len(marked) > 1:
                 add(
                     "ambiguous_checkbox",
-                    f"More than one {label} is marked: {', '.join(marked)}.",
+                    f"Cannot tell which {label} was selected: {', '.join(marked)} all look marked.",
                     [doc.filename],
                 )
         _check_cpt(doc, add)

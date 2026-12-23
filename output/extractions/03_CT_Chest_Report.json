@@ -30,7 +30,7 @@
     "nodule": {
       "laterality": "right",
       "lobe": "upper",
-      "segment": "posterior segment",
+      "segment": "posterior",
       "peripheral": null,
       "dimensions_mm": [
         18.0,
@@ -58,7 +58,7 @@
     "evidence": [
       {
         "field": "nodule_size",
-        "quote": "18 x 15 mm part-solid nodule"
+        "quote": "There is an 18 x 15 mm part-solid nodule in the right upper lobe, posterior segment (series 3, image 47)."
       },
       {
         "field": "lung_rads",

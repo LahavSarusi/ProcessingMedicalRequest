@@ -25,7 +25,7 @@
     "procedure": {
       "name": "robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance",
       "approach": "transbronchial",
-      "rationale": "This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+      "rationale": "This approach is preferred over CT-guided transthoracic biopsy given: Peripheral location accessible via airways, Lower pneumothorax risk (important given underlying COPD), Ability to sample mediastinal nodes if needed."
     },
     "nodule": {
       "laterality": "right",
