@@ -6,7 +6,7 @@ import os
 
 from .schemas import DocumentType, Severity
 
-DEFAULT_MODEL = "gemini-3.8-flash"
+DEFAULT_MODEL = "gemini-3.6-flash"
 API_ATTEMPTS = 4
 API_TIMEOUT_MS = 120_000
 

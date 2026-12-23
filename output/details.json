@@ -108,7 +108,7 @@
     },
     {
       "code": "pending_workup",
-      "message": "Not yet completed: EKG - to be obtained; Anesthesia pre-op evaluation scheduled.",
+      "message": "Not yet completed: EKG; Anesthesia pre-op evaluation.",
       "documents": [
         "02_Clinical_Notes_H_and_P.pdf"
       ]
@@ -124,7 +124,7 @@
     "provider_npi": "1234567890",
     "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
     "approach": "transbronchial",
-    "procedure_rationale": "This approach is preferred over CT-guided transthoracic biopsy given peripheral location accessible via airways, lower pneumothorax risk, and ability to sample mediastinal nodes if needed.",
+    "procedure_rationale": "This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed",
     "cpt_codes": [
       {
         "code": "31629",
@@ -255,15 +255,15 @@
     "01_Prior_Auth_Request_Form.pdf": [
       {
         "field": "nodule_size",
-        "quote": "18mm"
+        "quote": "18mm right upper lobe pulmonary nodule"
       },
       {
         "field": "lung_rads",
-        "quote": "Category 4B"
+        "quote": "Lung-RADS Classification: Category 4B"
       },
       {
         "field": "suv_max",
-        "quote": "SUVmax 4.2"
+        "quote": "(SUVmax 4.2)"
       },
       {
         "field": "fev1_percent",
@@ -277,7 +277,7 @@
       },
       {
         "field": "lung_rads",
-        "quote": "Lung-RADS 4B"
+        "quote": "Lung-RADS 4B."
       },
       {
         "field": "suv_max",
@@ -305,7 +305,7 @@
     "04_Laboratory_Results.pdf": [
       {
         "field": "inr",
-        "quote": "INR 1.0"
+        "quote": "INR 1.0 0.9-1.1"
       }
     ],
     "05_Pulmonary_Function_Tests.pdf": [

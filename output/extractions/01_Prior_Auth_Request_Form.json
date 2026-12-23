@@ -115,15 +115,15 @@
     "evidence": [
       {
         "field": "nodule_size",
-        "quote": "18mm"
+        "quote": "18mm right upper lobe pulmonary nodule"
       },
       {
         "field": "lung_rads",
-        "quote": "Category 4B"
+        "quote": "Lung-RADS Classification: Category 4B"
       },
       {
         "field": "suv_max",
-        "quote": "SUVmax 4.2"
+        "quote": "(SUVmax 4.2)"
       },
       {
         "field": "fev1_percent",

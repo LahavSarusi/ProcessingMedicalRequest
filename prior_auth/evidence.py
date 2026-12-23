@@ -24,6 +24,14 @@ def pdf_text(path: Path) -> str:
         return ""
 
 
+def check_all(documents: list[SourceDocument], pdf_folder: Path) -> list[Finding]:
+    return [
+        finding
+        for document in documents
+        for finding in check_quotes(document, pdf_text(pdf_folder / document.filename))
+    ]
+
+
 def check_quotes(document: SourceDocument, text: str) -> list[Finding]:
     """One warning per critical value without a quote that proves it."""
     quotes: dict[EvidenceField, list[str]] = {}

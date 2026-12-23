@@ -25,7 +25,7 @@
     "procedure": {
       "name": "robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance",
       "approach": "transbronchial",
-      "rationale": "This approach is preferred over CT-guided transthoracic biopsy given peripheral location accessible via airways, lower pneumothorax risk, and ability to sample mediastinal nodes if needed."
+      "rationale": "This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
     },
     "nodule": {
       "laterality": "right",
@@ -59,8 +59,8 @@
     "labs": [],
     "contraindications": [],
     "pending_workup": [
-      "EKG - to be obtained",
-      "Anesthesia pre-op evaluation scheduled"
+      "EKG",
+      "Anesthesia pre-op evaluation"
     ],
     "cited_studies": [
       {
@@ -87,7 +87,7 @@
       },
       {
         "field": "lung_rads",
-        "quote": "Lung-RADS 4B"
+        "quote": "Lung-RADS 4B."
       },
       {
         "field": "suv_max",
