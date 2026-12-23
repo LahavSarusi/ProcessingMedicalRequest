@@ -1,0 +1,70 @@
+{
+  "filename": "03_CT_Chest_Report.pdf",
+  "extraction": {
+    "document_type": "ct_report",
+    "document_date": "2025-10-15",
+    "patient": {
+      "name": "JOHNSON, MARGARET A.",
+      "date_of_birth": "1952-03-15",
+      "mrn": "847291",
+      "stated_age": 72
+    },
+    "request": {
+      "tracking_number": null,
+      "provider_name": null,
+      "provider_specialty": null,
+      "provider_npi": null,
+      "cpt_codes": [],
+      "diagnoses": [],
+      "requested_date": null,
+      "facility": null,
+      "signature_present": null,
+      "request_types_marked": [],
+      "priorities_marked": []
+    },
+    "procedure": {
+      "name": null,
+      "approach": null,
+      "rationale": null
+    },
+    "nodule": {
+      "laterality": "right",
+      "lobe": "upper",
+      "segment": "posterior segment",
+      "peripheral": null,
+      "dimensions_mm": [
+        18.0,
+        15.0
+      ],
+      "solid_component_mm": 12.0,
+      "characteristics": [
+        "part-solid",
+        "spiculated margins",
+        "no cavitation or calcification"
+      ],
+      "described_as_suspicious": true
+    },
+    "discovery_method": "ct_screening",
+    "lung_rads": "4B",
+    "suv_max": null,
+    "malignancy_risks": [],
+    "tissue_sampling_recommended": true,
+    "copd": true,
+    "fev1_percent": null,
+    "dlco_percent": null,
+    "labs": [],
+    "contraindications": [],
+    "pending_workup": [],
+    "cited_studies": [],
+    "evidence": [
+      {
+        "field": "nodule_size",
+        "quote": "There is an 18 x 15 mm part-solid nodule in the right upper lobe"
+      },
+      {
+        "field": "lung_rads",
+        "quote": "Lung-RADS Category: 4B"
+      }
+    ]
+  }
+}
