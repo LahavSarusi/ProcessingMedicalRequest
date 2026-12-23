@@ -1,0 +1,322 @@
+{
+  "extraction_source": "gemini:gemini-3.6-flash",
+  "recommendation": {
+    "status": "APPROVE",
+    "reason": "The clinical findings support tissue diagnosis of a suspicious right upper lobe pulmonary nodule (18 x 15 mm, Lung-RADS 4B, SUVmax 4.2). The requested procedure is appropriate given the peripheral nodule location and the patient's COPD. Coagulation and pulmonary function results show no clear contraindication."
+  },
+  "rules": [
+    {
+      "rule": "required_information",
+      "passed": true,
+      "explanation": "All required case details were found."
+    },
+    {
+      "rule": "suspicious_nodule",
+      "passed": true,
+      "explanation": "Suspicious nodule: Lung-RADS 4B, Brock malignancy risk 68%, Mayo Clinic malignancy risk 71%."
+    },
+    {
+      "rule": "tissue_sampling_recommended",
+      "passed": true,
+      "explanation": "Tissue sampling recommended in 02_Clinical_Notes_H_and_P.pdf, 03_CT_Chest_Report.pdf."
+    },
+    {
+      "rule": "procedure_fits_patient",
+      "passed": true,
+      "explanation": "The transbronchial approach fits the peripheral nodule location and the patient's COPD."
+    },
+    {
+      "rule": "no_clear_contraindication",
+      "passed": true,
+      "explanation": "Coagulation is normal, FEV1 is 62% and DLCO is 58% predicted."
+    }
+  ],
+  "blocking_findings": [],
+  "warnings": [
+    {
+      "code": "missing_cited_report",
+      "message": "Results of pet_ct_report are quoted, but the report itself is not in the case file, so they cannot be checked against the source.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf",
+        "02_Clinical_Notes_H_and_P.pdf"
+      ]
+    },
+    {
+      "code": "patient_age",
+      "message": "Stated age is 72, but the date of birth gives 73 on 2025-11-15.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf"
+      ]
+    },
+    {
+      "code": "patient_age",
+      "message": "Stated age is 72, but the date of birth gives 73 on 2025-11-10.",
+      "documents": [
+        "02_Clinical_Notes_H_and_P.pdf"
+      ]
+    },
+    {
+      "code": "patient_age",
+      "message": "Stated age is 72, but the date of birth gives 73 on 2025-10-15.",
+      "documents": [
+        "03_CT_Chest_Report.pdf"
+      ]
+    },
+    {
+      "code": "discovery_history",
+      "message": "The documents disagree on how the nodule was found: chest_xray in 01_Prior_Auth_Request_Form.pdf; ct_screening in 02_Clinical_Notes_H_and_P.pdf, 03_CT_Chest_Report.pdf.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf",
+        "02_Clinical_Notes_H_and_P.pdf",
+        "03_CT_Chest_Report.pdf"
+      ]
+    },
+    {
+      "code": "missing_signature",
+      "message": "The physician signature line is empty.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf"
+      ]
+    },
+    {
+      "code": "ambiguous_checkbox",
+      "message": "More than one request type is marked: Standard, Expedited.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf"
+      ]
+    },
+    {
+      "code": "ambiguous_checkbox",
+      "message": "More than one priority is marked: Urgent, Routine.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf"
+      ]
+    },
+    {
+      "code": "cpt_coding",
+      "message": "CPT 31632 is for an additional lobe, but only one lobe is targeted. Its primary code, 31628, is not on the request either.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf"
+      ]
+    },
+    {
+      "code": "cpt_coding",
+      "message": "CPT 31629 is a needle aspiration code, but the form describes it as 'Bronchoscopy with transbronchial lung biopsy'. A single-lobe transbronchial lung biopsy is 31628.",
+      "documents": [
+        "01_Prior_Auth_Request_Form.pdf"
+      ]
+    },
+    {
+      "code": "pending_workup",
+      "message": "Not yet completed: EKG - to be obtained; Anesthesia pre-op evaluation scheduled.",
+      "documents": [
+        "02_Clinical_Notes_H_and_P.pdf"
+      ]
+    }
+  ],
+  "case": {
+    "case_id": "PA-2025-847291",
+    "patient_name": "Margaret A. Johnson",
+    "date_of_birth": "1952-03-15",
+    "mrn": "847291",
+    "provider_name": "David Chen, MD",
+    "provider_specialty": "Pulmonology",
+    "provider_npi": "1234567890",
+    "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
+    "approach": "transbronchial",
+    "procedure_rationale": "This approach is preferred over CT-guided transthoracic biopsy given peripheral location accessible via airways, lower pneumothorax risk, and ability to sample mediastinal nodes if needed.",
+    "cpt_codes": [
+      {
+        "code": "31629",
+        "description": "Bronchoscopy with transbronchial lung biopsy"
+      },
+      {
+        "code": "31632",
+        "description": "Bronchoscopy with transbronchial lung biopsy, each additional lobe"
+      },
+      {
+        "code": "77012",
+        "description": "CT guidance for needle placement"
+      }
+    ],
+    "diagnoses": [
+      {
+        "code": "R91.1",
+        "description": "Solitary pulmonary nodule"
+      },
+      {
+        "code": "F17.211",
+        "description": "Nicotine dependence, cigarettes, in remission"
+      },
+      {
+        "code": "J44.9",
+        "description": "Chronic obstructive pulmonary disease, unspecified"
+      },
+      {
+        "code": "Z77.22",
+        "description": "Contact with and exposure to environmental tobacco smoke"
+      }
+    ],
+    "requested_date": "2025-12-10",
+    "facility": "UC Davis Medical Center, Sacramento, CA",
+    "laterality": "right",
+    "lobe": "upper",
+    "segment": "posterior segment",
+    "peripheral": true,
+    "nodule_dimensions_mm": [
+      18.0,
+      15.0
+    ],
+    "solid_component_mm": 12.0,
+    "nodule_characteristics": [
+      "part-solid",
+      "spiculated margins"
+    ],
+    "described_as_suspicious": true,
+    "lung_rads": "4B",
+    "suv_max": 4.2,
+    "malignancy_risks": [
+      {
+        "model": "Brock",
+        "percent": 68.0
+      },
+      {
+        "model": "Mayo Clinic",
+        "percent": 71.0
+      }
+    ],
+    "tissue_sampling_recommended_by": [
+      "02_Clinical_Notes_H_and_P.pdf",
+      "03_CT_Chest_Report.pdf"
+    ],
+    "copd": true,
+    "fev1_percent": 62.0,
+    "dlco_percent": 58.0,
+    "labs": [
+      {
+        "test": "PLATELETS",
+        "value": 245.0,
+        "unit": "x10³/µL",
+        "reference_low": 150.0,
+        "reference_high": 400.0
+      },
+      {
+        "test": "PT",
+        "value": 12.1,
+        "unit": "seconds",
+        "reference_low": 11.0,
+        "reference_high": 13.5
+      },
+      {
+        "test": "INR",
+        "value": 1.0,
+        "unit": null,
+        "reference_low": 0.9,
+        "reference_high": 1.1
+      },
+      {
+        "test": "PTT",
+        "value": 28.4,
+        "unit": "seconds",
+        "reference_low": 25.0,
+        "reference_high": 35.0
+      }
+    ],
+    "contraindications": [],
+    "sources": {
+      "case_id": "01_Prior_Auth_Request_Form.pdf",
+      "patient_name": "01_Prior_Auth_Request_Form.pdf",
+      "date_of_birth": "01_Prior_Auth_Request_Form.pdf",
+      "mrn": "02_Clinical_Notes_H_and_P.pdf",
+      "provider_name": "01_Prior_Auth_Request_Form.pdf",
+      "provider_specialty": "01_Prior_Auth_Request_Form.pdf",
+      "provider_npi": "01_Prior_Auth_Request_Form.pdf",
+      "procedure": "01_Prior_Auth_Request_Form.pdf",
+      "approach": "01_Prior_Auth_Request_Form.pdf",
+      "procedure_rationale": "02_Clinical_Notes_H_and_P.pdf",
+      "cpt_codes": "01_Prior_Auth_Request_Form.pdf",
+      "diagnoses": "01_Prior_Auth_Request_Form.pdf",
+      "requested_date": "01_Prior_Auth_Request_Form.pdf",
+      "facility": "01_Prior_Auth_Request_Form.pdf",
+      "laterality": "03_CT_Chest_Report.pdf",
+      "lobe": "03_CT_Chest_Report.pdf",
+      "segment": "03_CT_Chest_Report.pdf",
+      "nodule_dimensions_mm": "03_CT_Chest_Report.pdf",
+      "solid_component_mm": "03_CT_Chest_Report.pdf",
+      "nodule_characteristics": "03_CT_Chest_Report.pdf",
+      "lung_rads": "03_CT_Chest_Report.pdf",
+      "suv_max": "02_Clinical_Notes_H_and_P.pdf",
+      "fev1_percent": "05_Pulmonary_Function_Tests.pdf",
+      "dlco_percent": "05_Pulmonary_Function_Tests.pdf",
+      "labs": "04_Laboratory_Results.pdf"
+    }
+  },
+  "evidence": {
+    "01_Prior_Auth_Request_Form.pdf": [
+      {
+        "field": "nodule_size",
+        "quote": "18mm"
+      },
+      {
+        "field": "lung_rads",
+        "quote": "Category 4B"
+      },
+      {
+        "field": "suv_max",
+        "quote": "SUVmax 4.2"
+      },
+      {
+        "field": "fev1_percent",
+        "quote": "FEV1 62% predicted"
+      }
+    ],
+    "02_Clinical_Notes_H_and_P.pdf": [
+      {
+        "field": "nodule_size",
+        "quote": "18mm part-solid nodule"
+      },
+      {
+        "field": "lung_rads",
+        "quote": "Lung-RADS 4B"
+      },
+      {
+        "field": "suv_max",
+        "quote": "SUVmax of 4.2"
+      },
+      {
+        "field": "fev1_percent",
+        "quote": "FEV1: 1.52L (62% predicted)"
+      },
+      {
+        "field": "dlco_percent",
+        "quote": "DLCO: 58% predicted"
+      }
+    ],
+    "03_CT_Chest_Report.pdf": [
+      {
+        "field": "nodule_size",
+        "quote": "18 x 15 mm part-solid nodule"
+      },
+      {
+        "field": "lung_rads",
+        "quote": "Lung-RADS Category: 4B"
+      }
+    ],
+    "04_Laboratory_Results.pdf": [
+      {
+        "field": "inr",
+        "quote": "INR 1.0"
+      }
+    ],
+    "05_Pulmonary_Function_Tests.pdf": [
+      {
+        "field": "fev1_percent",
+        "quote": "FEV1 62% predicted"
+      },
+      {
+        "field": "dlco_percent",
+        "quote": "DLCO 58% predicted"
+      }
+    ]
+  }
+}

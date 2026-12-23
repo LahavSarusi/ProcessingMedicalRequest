@@ -1,0 +1,106 @@
+{
+  "filename": "02_Clinical_Notes_H_and_P.pdf",
+  "extraction": {
+    "document_type": "clinical_notes",
+    "document_date": "2025-11-10",
+    "patient": {
+      "name": "JOHNSON, MARGARET A.",
+      "date_of_birth": "1952-03-15",
+      "mrn": "847291",
+      "stated_age": 72
+    },
+    "request": {
+      "tracking_number": null,
+      "provider_name": null,
+      "provider_specialty": null,
+      "provider_npi": null,
+      "cpt_codes": [],
+      "diagnoses": [],
+      "requested_date": null,
+      "facility": null,
+      "signature_present": null,
+      "request_types_marked": [],
+      "priorities_marked": []
+    },
+    "procedure": {
+      "name": "robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance",
+      "approach": "transbronchial",
+      "rationale": "This approach is preferred over CT-guided transthoracic biopsy given peripheral location accessible via airways, lower pneumothorax risk, and ability to sample mediastinal nodes if needed."
+    },
+    "nodule": {
+      "laterality": "right",
+      "lobe": "upper",
+      "segment": "posterior segment",
+      "peripheral": true,
+      "dimensions_mm": [
+        18.0
+      ],
+      "solid_component_mm": 12.0,
+      "characteristics": [
+        "part-solid",
+        "spiculated margins",
+        "FDG-avid"
+      ],
+      "described_as_suspicious": true
+    },
+    "discovery_method": "ct_screening",
+    "lung_rads": "4B",
+    "suv_max": 4.2,
+    "malignancy_risks": [
+      {
+        "model": "Brock",
+        "percent": 68.0
+      }
+    ],
+    "tissue_sampling_recommended": true,
+    "copd": true,
+    "fev1_percent": 62.0,
+    "dlco_percent": 58.0,
+    "labs": [],
+    "contraindications": [],
+    "pending_workup": [
+      "EKG - to be obtained",
+      "Anesthesia pre-op evaluation scheduled"
+    ],
+    "cited_studies": [
+      {
+        "type": "ct_report",
+        "date": "2025-10-15"
+      },
+      {
+        "type": "pet_ct_report",
+        "date": "2025-10-28"
+      },
+      {
+        "type": "pft_report",
+        "date": "2025-11-05"
+      },
+      {
+        "type": "lab_report",
+        "date": "2025-11-08"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "nodule_size",
+        "quote": "18mm part-solid nodule"
+      },
+      {
+        "field": "lung_rads",
+        "quote": "Lung-RADS 4B"
+      },
+      {
+        "field": "suv_max",
+        "quote": "SUVmax of 4.2"
+      },
+      {
+        "field": "fev1_percent",
+        "quote": "FEV1: 1.52L (62% predicted)"
+      },
+      {
+        "field": "dlco_percent",
+        "quote": "DLCO: 58% predicted"
+      }
+    ]
+  }
+}

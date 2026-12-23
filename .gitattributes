@@ -1,0 +1,2 @@
+# Keep PDFs byte-for-byte: Git otherwise treats these files as text and rewrites line endings.
+*.pdf binary

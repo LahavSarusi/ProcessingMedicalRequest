@@ -1,0 +1,68 @@
+{
+  "filename": "05_Pulmonary_Function_Tests.pdf",
+  "extraction": {
+    "document_type": "pft_report",
+    "document_date": "2025-11-05",
+    "patient": {
+      "name": "JOHNSON, MARGARET A.",
+      "date_of_birth": "1952-03-15",
+      "mrn": "847291",
+      "stated_age": 73
+    },
+    "request": {
+      "tracking_number": null,
+      "provider_name": null,
+      "provider_specialty": null,
+      "provider_npi": null,
+      "cpt_codes": [],
+      "diagnoses": [],
+      "requested_date": null,
+      "facility": null,
+      "signature_present": null,
+      "request_types_marked": [],
+      "priorities_marked": []
+    },
+    "procedure": {
+      "name": null,
+      "approach": null,
+      "rationale": null
+    },
+    "nodule": {
+      "laterality": null,
+      "lobe": null,
+      "segment": null,
+      "peripheral": null,
+      "dimensions_mm": [],
+      "solid_component_mm": null,
+      "characteristics": [],
+      "described_as_suspicious": null
+    },
+    "discovery_method": null,
+    "lung_rads": null,
+    "suv_max": null,
+    "malignancy_risks": [],
+    "tissue_sampling_recommended": null,
+    "copd": true,
+    "fev1_percent": 62.0,
+    "dlco_percent": 58.0,
+    "labs": [],
+    "contraindications": [],
+    "pending_workup": [],
+    "cited_studies": [
+      {
+        "type": "ct_report",
+        "date": null
+      }
+    ],
+    "evidence": [
+      {
+        "field": "fev1_percent",
+        "quote": "FEV1 62% predicted"
+      },
+      {
+        "field": "dlco_percent",
+        "quote": "DLCO 58% predicted"
+      }
+    ]
+  }
+}

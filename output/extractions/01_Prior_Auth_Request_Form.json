@@ -1,0 +1,134 @@
+{
+  "filename": "01_Prior_Auth_Request_Form.pdf",
+  "extraction": {
+    "document_type": "prior_auth_form",
+    "document_date": "2025-11-15",
+    "patient": {
+      "name": "JOHNSON, MARGARET A.",
+      "date_of_birth": "1952-03-15",
+      "mrn": null,
+      "stated_age": 72
+    },
+    "request": {
+      "tracking_number": "PA-2025-847291",
+      "provider_name": "David Chen, MD",
+      "provider_specialty": "Pulmonology",
+      "provider_npi": "1234567890",
+      "cpt_codes": [
+        {
+          "code": "31629",
+          "description": "Bronchoscopy with transbronchial lung biopsy"
+        },
+        {
+          "code": "31632",
+          "description": "Bronchoscopy with transbronchial lung biopsy, each additional lobe"
+        },
+        {
+          "code": "77012",
+          "description": "CT guidance for needle placement"
+        }
+      ],
+      "diagnoses": [
+        {
+          "code": "R91.1",
+          "description": "Solitary pulmonary nodule"
+        },
+        {
+          "code": "F17.211",
+          "description": "Nicotine dependence, cigarettes, in remission"
+        },
+        {
+          "code": "J44.9",
+          "description": "Chronic obstructive pulmonary disease, unspecified"
+        },
+        {
+          "code": "Z77.22",
+          "description": "Contact with and exposure to environmental tobacco smoke"
+        }
+      ],
+      "requested_date": "2025-12-10",
+      "facility": "UC Davis Medical Center, Sacramento, CA",
+      "signature_present": false,
+      "request_types_marked": [
+        "Standard",
+        "Expedited"
+      ],
+      "priorities_marked": [
+        "Urgent",
+        "Routine"
+      ]
+    },
+    "procedure": {
+      "name": "Robotic-Assisted Transbronchial Lung Biopsy",
+      "approach": "transbronchial",
+      "rationale": "Robotic-assisted bronchoscopy with electromagnetic navigation and CT fluoroscopy guidance provides optimal approach for this peripheral lesion while minimizing pneumothorax risk compared to CT-guided transthoracic needle biopsy (patient has underlying COPD with FEV1 62% predicted)."
+    },
+    "nodule": {
+      "laterality": "right",
+      "lobe": "upper",
+      "segment": "segment 2",
+      "peripheral": true,
+      "dimensions_mm": [
+        18.0
+      ],
+      "solid_component_mm": null,
+      "characteristics": [
+        "part-solid",
+        "spiculated margins"
+      ],
+      "described_as_suspicious": true
+    },
+    "discovery_method": "chest_xray",
+    "lung_rads": "4B",
+    "suv_max": 4.2,
+    "malignancy_risks": [
+      {
+        "model": "Brock",
+        "percent": 68.0
+      },
+      {
+        "model": "Mayo Clinic",
+        "percent": 71.0
+      }
+    ],
+    "tissue_sampling_recommended": true,
+    "copd": true,
+    "fev1_percent": 62.0,
+    "dlco_percent": null,
+    "labs": [],
+    "contraindications": [],
+    "pending_workup": [],
+    "cited_studies": [
+      {
+        "type": "other",
+        "date": "2025-10-01"
+      },
+      {
+        "type": "ct_report",
+        "date": "2025-10-15"
+      },
+      {
+        "type": "pet_ct_report",
+        "date": "2025-10-28"
+      }
+    ],
+    "evidence": [
+      {
+        "field": "nodule_size",
+        "quote": "18mm"
+      },
+      {
+        "field": "lung_rads",
+        "quote": "Category 4B"
+      },
+      {
+        "field": "suv_max",
+        "quote": "SUVmax 4.2"
+      },
+      {
+        "field": "fev1_percent",
+        "quote": "FEV1 62% predicted"
+      }
+    ]
+  }
+}
